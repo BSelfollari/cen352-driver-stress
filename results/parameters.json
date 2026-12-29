@@ -1,0 +1,14 @@
+{
+  "intercept": 39.725913121257605,
+  "traffic_density": 0.2464779723465376,
+  "horn_events_per_min": 0.2885486916060825,
+  "avg_speed": -0.14625573638034733,
+  "signal_wait_time": 0.18706289824591454,
+  "road_quality_score": -1.9451467623136058,
+  "mult_Beginner": 1.1972075120178032,
+  "mult_Intermediate": 1.0,
+  "mult_Expert": 0.8052134454613157,
+  "offset_Beginner": -1.018397077577928,
+  "offset_Intermediate": 0.0,
+  "offset_Expert": 0.9322419436874196
+}
