@@ -4,7 +4,7 @@ Epoka University · Department of Computer Engineering · 2026–2027 · Team **
 
 | | Link |
 |---|---|
-| Live Streamlit app | _paste the Streamlit Cloud URL here_ |
+| Live Streamlit app | https://cen352-driver-stress-s5hyvwztfemor6xgeuyxk6.streamlit.app/ |
 | Final Kaggle notebook (public) | _paste the public notebook URL here_ |
 | Kaggle competition | _paste the competition link here_ |
 
